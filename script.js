@@ -1,6 +1,6 @@
 const makeChange = (c) => {
   // your name here
-	c=number(c);
+	c=Number(c);
 	let q=Math.floor(c/25);
 	c=c%25;
 	let d=Math.floor(c/10);
